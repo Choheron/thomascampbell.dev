@@ -199,14 +199,14 @@ export default function WaveReveal({
   });
 
   return (
-    <div
+    <span
       className={cn(
-        "relative flex flex-wrap justify-center whitespace-pre px-2 text-4xl font-black md:px-6 md:text-7xl",
+        "relative flex flex-wrap justify-center whitespace-pre text-4xl font-black md:text-7xl",
         className,
       )}
     >
-      {nodes}
-      <div className="sr-only">{text}</div>
-    </div>
+      <span aria-hidden="true" className="contents">{nodes}</span>
+      <span className="sr-only">{text}</span>
+    </span>
   );
 }

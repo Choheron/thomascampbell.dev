@@ -19,7 +19,7 @@ const ThemeSwitcher = () => {
       <button
         onClick={() => setTheme(currentTheme === "dark" ? "light" : "dark")}
         type="button"
-        className="flex h-10 w-10 p-2 items-center justify-center rounded-md border border-gray-800 text-gray-800 focus:outline-none focus:ring-0 focus:ring-gray-200 dark:border-slate-300 dark:text-white hover:bg-black/30"
+        className="flex h-10 w-10 p-2 items-center justify-center rounded-md border border-gray-800 text-gray-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-gray-800 dark:focus-visible:ring-slate-300 focus-visible:ring-offset-2 focus-visible:ring-offset-background dark:border-slate-300 dark:text-white hover:bg-black/30"
         aria-label="Dark/Light Mode Toggle Button"
       >
         <svg

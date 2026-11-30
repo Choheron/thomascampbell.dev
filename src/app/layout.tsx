@@ -11,7 +11,8 @@ const ShareTechMono = localFont({
 const siteUrl = "https://thomascampbell.dev";
 const siteDescription = "Thomas Campbell is a Site Reliability Engineer for Oracle Kubernetes Engine with a passion for Kubernetes, Automation, Highly Available Systems, and Software Engineering.";
 const siteTitle = "Thomas Campbell | Site Reliability Engineer";
-const ogImage = "/images/headshot/ThomasHeadshotCropped.webp";
+const headshotImage = "/images/headshot/ThomasHeadshotCropped.webp";
+const ogImage = "/images/og/home.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -38,8 +39,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        width: 800,
-        height: 800,
+        width: 1200,
+        height: 630,
         alt: "Thomas Campbell - Site Reliability Engineer",
       },
     ],
@@ -72,7 +73,7 @@ export default function RootLayout({
                 name: "Thomas Campbell",
                 alternateName: "ChoHeron",
                 url: siteUrl,
-                image: `${siteUrl}${ogImage}`,
+                image: `${siteUrl}${headshotImage}`,
                 description: siteDescription,
                 jobTitle: "Site Reliability Engineer",
                 worksFor: { "@type": "Organization", name: "Oracle", url: "https://www.oracle.com" },

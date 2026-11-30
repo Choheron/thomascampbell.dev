@@ -4,7 +4,7 @@ export default function ExperienceBlock() {
   const employmentEvents = [
     { 
       id: "1", 
-      title: "Site Reliability Developer",
+      title: "Site Reliability Engineer",
       company: "Oracle",
       location: "Austin, TX - Hybrid",
       // description: "Site Reliability Developer with Oracle Cloud Infrastructure working on the Oracle Kubernetes Engine (OKE). Responsibilities include work Organizing and Conducting Deployments, Region Buildout/Expansions, Incident Response, etc. Focusing on developing automation, tools, and scalable solutions that ensure the high availability, performance, and resilience of OKE", 
@@ -29,7 +29,7 @@ export default function ExperienceBlock() {
   ]
 
   return (
-    <div className="w-full h-fit px-10 py-2 max-w-full">
+    <div className="w-full h-fit px-2 lg:px-10 py-2 max-w-full">
       <h2 className="text-2xl underline pb-2"><b>Experience:</b></h2>
       <div className="w-full mx-auto">
         <AnimatedTimeline

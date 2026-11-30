@@ -57,6 +57,7 @@ export default function Marquee({
       {Array.from({ length: repeat }).map((_, index) => (
         <div
           key={`item-${index}`}
+          aria-hidden={index > 0 || undefined}
           className={cn("flex shrink-0 [gap:var(--gap)]", {
             "group-hover:[animation-play-state:paused]": pauseOnHover,
             "[animation-direction:reverse]": reverse,

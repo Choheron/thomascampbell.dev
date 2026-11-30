@@ -25,23 +25,37 @@ export default function CertsBlock() {
   }
 
   function certToIssueDate(cert: Certification) {
-    const certDate = (new Date(cert.issue_date))
-    const month = (certDate.getMonth() + 1)
-    const day = (certDate.getDate() + 1)
-    const year = certDate.getFullYear()
+    // issue_date is parsed from "YYYY-MM-DD" (UTC midnight), so format in UTC to keep the day correct
+    return new Date(cert.issue_date).toLocaleDateString("en-US", {
+      timeZone: "UTC",
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    })
+  }
 
-    return `${day}/${month}/${year}`
+  function isCertActive(cert: Certification) {
+    /**
+     * Return a boolean True if a cert is still Active (has not yet expired), False if the Cert is expired
+     * 
+     * @param cert - Certification being checked
+     * @returns Boolean status of cert being active
+     */
+    const today = new Date();
+    const certExpireDate = new Date(cert.expire_date);
+
+    return (today < certExpireDate)
   }
 
   return (
-    <div className="w-full h-fit px-10 py-2 max-w-full">
-      <h2 className="text-2xl underline pb-2"><b>Certifications:</b></h2>
+    <div className="w-full h-fit px-2 lg:px-10 py-2 max-w-full">
+      <h2 className="text-2xl underline pb-2"><b>Active Certifications:</b></h2>
       <div className="w-full mx-auto flex flex-wrap justify-around py-10">
-        {certObjs.sort(certSort).map((obj, index) => {
+        {certObjs.sort(certSort).filter((cert) => (isCertActive(cert))).map((obj, index) => {
           return (
             <a key={index} href={obj.link} target="_blank" rel="noreferrer noopener" title={obj.title} className="group">
-              <img loading="lazy" className="size-24 m-2 lg:size-36 hover:scale-110 transition-all duration-200" src={obj.img_src} alt={obj.title + " Badge"} />
-              <p className="text-center mt-2 opacity-0 group-hover:opacity-100 transition-all duration-200">Issued: {certToIssueDate(obj)}</p>
+              <img loading="lazy" className="size-25 m-2 lg:size-30 hover:scale-110 transition-all duration-200" src={obj.img_src} alt={obj.title + " Badge"} />
+              <p className="text-center text-xs mt-2 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-all duration-200">Issued: {certToIssueDate(obj)}</p>
             </a>
           )
         })}

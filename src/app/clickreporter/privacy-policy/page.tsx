@@ -3,6 +3,7 @@ import Link from "next/link"
 export const metadata = {
   title: "ClickReporter – Privacy Policy",
   description: "Privacy policy for the ClickReporter browser extension.",
+  alternates: { canonical: "/clickreporter/privacy-policy" },
   robots: { index: true, follow: true },
 }
 
@@ -12,10 +13,10 @@ export default function PrivacyPolicyPage() {
 
       {/* Nav */}
       <nav className="w-full px-8 py-4 flex items-center justify-between border-b border-foreground/10">
-        <Link href="/clickreporter" className="text-sm text-foreground/50 hover:text-foreground transition-colors duration-150">
+        <Link href="/clickreporter" className="text-sm text-foreground/70 hover:text-foreground transition-colors duration-150">
           ← ClickReporter
         </Link>
-        <Link href="/" className="text-sm text-foreground/50 hover:text-foreground transition-colors duration-150">
+        <Link href="/" className="text-sm text-foreground/70 hover:text-foreground transition-colors duration-150">
           thomascampbell.dev
         </Link>
       </nav>
@@ -23,7 +24,7 @@ export default function PrivacyPolicyPage() {
       {/* Content */}
       <main className="w-full max-w-3xl mx-auto px-8 py-16">
         <h1 className="text-4xl font-bold tracking-tight mb-2">ClickReporter Privacy Policy</h1>
-        <p className="text-sm text-foreground/50 mb-10">Last updated: March 13, 2026</p>
+        <p className="text-sm text-foreground/70 mb-10">Last updated: March 13, 2026</p>
 
         <p className="text-foreground/70 leading-relaxed mb-10">
           ClickReporter ("the Extension") is a browser extension that lets you send links from social media platforms to Discord webhooks with a single click. This policy explains what data the Extension collects, how it is used, and your rights over that data.
@@ -97,12 +98,12 @@ export default function PrivacyPolicyPage() {
           <ul className="flex flex-col gap-4 text-sm text-foreground/70 leading-relaxed list-none">
             <li>
               <strong className="text-foreground">Discord</strong>{" "}
-              (<a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">Privacy Policy</a>) –
+              (<a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-700 dark:text-blue-500 hover:underline">Privacy Policy</a>) –
               Used for OAuth authentication and to deliver webhook messages. Only the URL you choose to share (and your optional comment) is sent to Discord. Discord's own privacy policy governs how they handle data received via webhooks.
             </li>
             <li>
               <strong className="text-foreground">Lemon Squeezy</strong>{" "}
-              (<a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline">Privacy Policy</a>) –
+              (<a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-700 dark:text-blue-500 hover:underline">Privacy Policy</a>) –
               Used to activate and validate Pro licenses. Your license key and a locally-generated instance identifier are shared with Lemon Squeezy for this purpose.
             </li>
           </ul>
@@ -156,15 +157,15 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-lg font-semibold mb-4">8. Contact</h2>
           <p className="text-sm text-foreground/70 leading-relaxed">
             If you have questions about this privacy policy, reach out to{" "}
-            <a href="mailto:business@thomascampbell.dev" className="text-blue-500 hover:underline">business@thomascampbell.dev</a>.
+            <a href="mailto:business@thomascampbell.dev" className="text-blue-700 dark:text-blue-500 hover:underline">business@thomascampbell.dev</a>.
           </p>
         </section>
       </main>
 
       {/* Footer */}
-      <footer className="w-full border-t border-foreground/10 mt-8 py-8 px-8 text-center text-xs text-foreground/40">
+      <footer className="w-full border-t border-foreground/10 mt-8 py-8 px-8 text-center text-xs text-foreground/70">
         Built by{" "}
-        <Link href="/" className="underline hover:text-foreground/70 transition-colors">
+        <Link href="/" className="underline hover:text-foreground transition-colors">
           Thomas Campbell
         </Link>
       </footer>

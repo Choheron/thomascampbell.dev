@@ -13,7 +13,7 @@ export default function EducationBlock() {
   ]
 
   return (
-    <div className="w-full h-fit px-10 py-2 max-w-full">
+    <div className="w-full h-fit px-2 lg:px-10 py-2 max-w-full">
       <h2 className="text-2xl underline pb-2"><b>Education:</b></h2>
       <div className="w-full mx-auto">
         <EducationAnimatedTimeline

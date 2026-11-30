@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
-import "../globals.css";
-import ThemeProvider from "@/utils/ThemeProvider";
-import ThemeSwitcher from "@/components/theme_switcher";
 
 const rootUrl = "https://thomascampbell.dev";
 const siteUrl = `${rootUrl}/clickreporter`;
 const siteDescription = "ClickReporter is a browser extension allowing for direct sending of social media posts and websites to a configured Discord Webhook or group of Discord Webhooks.";
 const siteTitle = "ClickReporter | Monitor Fast";
-const ogImage = "/images/projects/clickrepoter/Logo_Pro_4x3_Transparent.png";
+const logoImage = "/images/projects/clickreporter/Logo_Pro_4x3_Transparent.png";
+const ogImage = "/images/og/clickreporter.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL(rootUrl),
@@ -16,7 +14,7 @@ export const metadata: Metadata = {
   keywords: "ClickReporter, Discord Webhooks, Discord, Social Share, Share to Discord, Direct to Discord, Webhooks, Browser Extension, Firefox Extension, Chrome Extension, Social Media Monitoring, Reddit, Twitter, YouTube, Instagram",
   authors: [{ name: "Thomas Campbell", url: rootUrl }],
   icons: {
-    icon: '/images/projects/clickrepoter/logos/logo_48.png'
+    icon: '/images/projects/clickreporter/logos/logo_48.png'
   },
   alternates: {
     canonical: "/clickreporter",
@@ -34,8 +32,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        width: 800,
-        height: 800,
+        width: 1200,
+        height: 630,
         alt: "ClickReporter Pro Logo",
       },
     ],
@@ -48,16 +46,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default function ClickReporterLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`relative antialiased`}
-      >
+    <>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -66,7 +61,7 @@ export default function RootLayout({
               "@type": "SoftwareApplication",
               name: "ClickReporter",
               url: siteUrl,
-              image: `${rootUrl}${ogImage}`,
+              image: `${rootUrl}${logoImage}`,
               description: siteDescription,
               applicationCategory: "BrowserApplication",
               applicationSubCategory: "Browser Extension",
@@ -95,7 +90,6 @@ export default function RootLayout({
           }}
         />
         {children}
-      </body>
-    </html>
+    </>
   );
 }

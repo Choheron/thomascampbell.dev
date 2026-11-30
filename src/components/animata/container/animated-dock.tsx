@@ -94,7 +94,7 @@ function DockIcon({
   const [isHovered, setIsHovered] = useState(false); // State for hover effect
 
   return (
-    <Link href={href}>
+    <Link href={href} aria-label={title}>
       <motion.div
         ref={ref} // Reference for measuring
         style={{ width, height }} // Set dynamic width and height
@@ -160,6 +160,7 @@ const SmallDock = ({
                 <Link
                   href={item.href}
                   key={item.title}
+                  aria-label={item.title}
                   className="flex h-10 w-10 items-center justify-center rounded-full bg-white/20 text-black shadow-md backdrop-blur-md dark:bg-black/20 dark:text-white"
                 >
                   <div className="h-4 w-4">{item.icon}</div> {/* Render the icon */}
@@ -173,7 +174,8 @@ const SmallDock = ({
       <button
         onClick={() => setIsOpen(!isOpen)} // Toggle isOpen state on click
         className="flex h-10 w-10 items-center justify-center rounded-full bg-white/20 text-black shadow-md backdrop-blur-md dark:bg-black/20 dark:text-white"
-        aria-label="Link dock button"
+        aria-label="Social links"
+        aria-expanded={isOpen}
       >
         {/* Render the appropriate icon based on open/close state */}
         {isOpen ? (

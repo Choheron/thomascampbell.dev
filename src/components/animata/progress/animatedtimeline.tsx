@@ -100,7 +100,7 @@ const TimelineItem: React.FC<TimelineItemProps> = ({
             <span className="text-sm italic" style={{ color: styles.dateColor }}>
               {event.date}
             </span>
-            <p className="text-lg font-semibold group-hover:underline -mt-1" style={{ color: styles.titleColor }}>
+            <p className="text-lg font-semibold -mt-1" style={{ color: styles.titleColor }}>
               {event.title}
             </p>
             <div className="flex">
