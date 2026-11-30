@@ -1,11 +1,10 @@
 export default function AboutBlock() {
   const aboutMeText = `	
-	  I am <b>Thomas Campbell</b>, a <i>Site Reliability Engineer</i> based in Austin, TX, working on the <b>Oracle Kubernetes Engine</b> at OCI.
+	  I'm <b>Thomas Campbell</b>, a <i>Site Reliability Engineer</i> based in Austin, TX, working on <b>Oracle Kubernetes Engine</b> at OCI, keeping Kubernetes running smoothly for thousands of customers.
     <br><br>
-    I find myself driven by an urge to learn, build, create, and explore. Building highly available, scalable, and automated systems that enable teams to deliver software efficiently and reliably is what makes me tick.
-    I have spent my career building, deploying, maintaining, and scaling robust applications, systems, and services. I find myself facinated by highly available systems and getting hands on to see how Infrastructure and servies work.
-    <br><br> 
-    In my free time I code side projects, lift, take pictures, and work on my homelab.
+    I'm driven by an urge to learn, build, and explore. What makes me happy is building systems that are highly available, scalable, and automated, so teams can ship software quickly and reliably. I've spent my career building, deploying, and scaling the applications and infrastructure behind that, and I still love digging into how it all works under the hood.
+    <br><br>
+    Outside of work, you'll find me coding side projects, lifting, taking pictures, or tinkering with my homelab.
 	`
 
 

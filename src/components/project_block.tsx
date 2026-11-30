@@ -34,14 +34,14 @@ export default function ProjectBlock() {
       legacy: false,
       base_className: ""
     },
-    // { 
-    //   title: "OllamTermUI",
-    //   logo: <img loading="lazy" className="w-3/4 mx-auto -mt-3 rounded-2xl" src="https://github.com/Choheron/OllamaTermUI/blob/main/assets/OllamaTermUI_TitleCard.png?raw=true" alt="OllamaTermUI Title Card" />,
-    //   description: "A textual terminal GUI for basic interaction with Ollama.",
-    //   href: "https://github.com/Choheron/OllamaTermUI/tree/main",
-    //   legacy: false,
-    //   base_className: ""
-    // },
+    { 
+      title: "OllamaTermUI",
+      logo: <img loading="lazy" className="w-3/4 mx-auto -mt-3 rounded-2xl" src="https://github.com/Choheron/OllamaTermUI/blob/main/assets/OllamaTermUI_TitleCard.png?raw=true" alt="OllamaTermUI Title Card" />,
+      description: "A textual terminal GUI for basic interaction with Ollama.",
+      href: "https://github.com/Choheron/OllamaTermUI/tree/main",
+      legacy: false,
+      base_className: ""
+    },
     { 
       title: "ThisWebsiteDoesNothing.com",
       logo: (
@@ -67,7 +67,7 @@ export default function ProjectBlock() {
   ]
 
   return (
-    <div className="w-full h-fit px-2 lg:px-10 py-2 max-w-full">
+    <div className="w-full h-fit px-2 lg:px-5 py-2 max-w-full">
       <h2 className="text-2xl underline pb-2">Projects/For Fun:</h2>
       <div className="flex flex-wrap justify-around w-full">
         {projects.map((project, index) => {

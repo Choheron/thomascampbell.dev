@@ -10,7 +10,7 @@ const features = [
     pro: "Unlimited",
   },
   {
-    title: "Add a Message to the shared link",
+    title: "Add a Message to the Shared Link",
     description: "Include a custom message with the shared links/posts.",
     basic: "✅",
     pro: "✅",
@@ -48,7 +48,7 @@ const supported_socials = [
     coming_soon: ["Profiles"]
   },
   {
-    title: "Youtube",
+    title: "YouTube",
     methods: ["Videos (Browse)", "Videos (Watch Page)"],
     coming_soon: ["Channels", "Shorts"]
   },
@@ -78,7 +78,7 @@ const screenshots = [
   {
     src: "/images/projects/clickreporter/screenshots/RedditExample_V1.png",
     alt: "ClickReporter on Reddit",
-    caption: "Share reddit posts directly to Discord",
+    caption: "Share Reddit posts directly to Discord",
   },
   {
     src: "/images/projects/clickreporter/screenshots/TwitterCLickReporterExample_V1.png",
@@ -93,7 +93,7 @@ const screenshots = [
   {
     src: "/images/projects/clickreporter/screenshots/WebhookSelectionPopup.png",
     alt: "Visual Popup for selecting Webhooks or Groups",
-    caption: "Having multiple popups configured prompts a selection popup",
+    caption: "Having multiple webhooks configured prompts a selection popup",
   },
 ]
 
@@ -189,14 +189,14 @@ export default function ClickReporterPage() {
         </div>
       </section>
 
-      {/* Features */}
+      {/* Supported Socials */}
       <section className="w-full max-w-5xl mx-auto px-8 py-16">
         <h2 className="text-2xl font-bold mb-10 text-center">Supported Socials</h2>
         <div className="rounded-2xl border border-foreground/10 overflow-hidden">
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b border-foreground/10 bg-foreground/5">
-                <th className="text-left px-5 py-3 font-semibold text-foreground/70 w-1/4">Feature</th>
+                <th className="text-left px-5 py-3 font-semibold text-foreground/70 w-1/4">Platform</th>
                 <th className="text-left px-5 py-3 font-semibold text-foreground/70">Supported Methods</th>
                 <th className="text-left px-5 py-3 font-semibold text-foreground/70">Planned Methods</th>
               </tr>
@@ -205,8 +205,8 @@ export default function ClickReporterPage() {
               {supported_socials.map((social, i) => (
                 <tr key={social.title} className={i % 2 === 0 ? "" : "bg-foreground/2"}>
                   <td className="px-5 py-4 font-semibold align-top">{social.title}</td>
-                  <td className="px-5 py-4 text-foreground/60 leading-relaxed align-top">{social.methods.map((method, i) => (<p>{method}</p>))}</td>
-                  <td className="px-5 py-4 text-foreground/60 leading-relaxed align-top">{social.coming_soon?.map((method, i) => (<p>{method}</p>))}</td>
+                  <td className="px-5 py-4 text-foreground/60 leading-relaxed align-top">{social.methods.map((method, i) => (<p key={i}>{method}</p>))}</td>
+                  <td className="px-5 py-4 text-foreground/60 leading-relaxed align-top">{social.coming_soon?.map((method, i) => (<p key={i}>{method}</p>))}</td>
                 </tr>
               ))}
             </tbody>

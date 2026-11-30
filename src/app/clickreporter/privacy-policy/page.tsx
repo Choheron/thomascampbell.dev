@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
                 {[
                   {
                     data: "Discord user ID, display name, and avatar URL",
-                    why: "Personalises messages sent to your webhooks (your name and avatar appear on Discord messages)",
+                    why: "Personalizes messages sent to your webhooks (your name and avatar appear on Discord messages)",
                     where: "Locally in your browser via chrome.storage.sync",
                   },
                   {
